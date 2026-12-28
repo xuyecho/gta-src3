@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coral Vice: Bahia Heat</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="game"></canvas>
+<div id="hud">
+  <div class="row"><span id="cash">$0</span><span id="stars"></span><span id="timer"></span></div>
+  <div class="bar"><div id="hpbar"></div></div>
+  <div id="carhp">On foot</div>
+  <div id="objective"></div>
+  <canvas id="minimap" width="180" height="180"></canvas>
+  <button id="help-btn">? Controls (H)</button>
+</div>
+<div id="toast"></div>
+<div id="help"><h3>Controls</h3><p>WASD / Arrows - move &amp; drive<br>F / Enter - enter, exit or steal a car<br>Space - punch (on foot)<br>Shift - run<br>P / Esc - pause &nbsp; M - mute &nbsp; H - this help</p><p>Follow the red marker. Crimes raise stars; hide from cruisers to cool down. Progress and cash auto-save.</p></div>
+<div id="overlay"></div>
+<script type="module" src="src/main.js"></script>
+</body></html>
